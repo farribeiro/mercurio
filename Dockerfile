@@ -1,4 +1,4 @@
-FROM ghcr.io/ronoaldo/luantiserver:5.18.0
+FROM ghcr.io/ronoaldo/luantiserver:5.18.1
 
 # Setup system-wide settings
 USER root
